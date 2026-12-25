@@ -1,5 +1,10 @@
 FROM nginx:1.31.11
-LABEL maintainer="Jonas Alfredsson <jonas.alfredsson@protonmail.com>"
+# Fork of https://github.com/JonasAlfredsson/docker-nginx-certbot (MIT).
+# Upstream copyright notices are preserved in LICENSE.
+LABEL org.opencontainers.image.title="docker-nginx-certbot" \
+      org.opencontainers.image.description="Nginx + Certbot image, fork of JonasAlfredsson/docker-nginx-certbot" \
+      org.opencontainers.image.source="https://github.com/ttkwzyttk/docker-nginx-certbot" \
+      org.opencontainers.image.licenses="MIT"
 
 ENV CERTBOT_DNS_AUTHENTICATORS="\
     cloudflare \

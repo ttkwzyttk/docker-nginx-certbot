@@ -1,5 +1,11 @@
 # docker-nginx-certbot
 
+> Fork maintained at [ttkwzyttk/docker-nginx-certbot](https://github.com/ttkwzyttk/docker-nginx-certbot), based on
+> [JonasAlfredsson/docker-nginx-certbot](https://github.com/JonasAlfredsson/docker-nginx-certbot) (MIT, see [LICENSE](./LICENSE))
+> at commit `c300522`. This fork publishes the Debian image for `linux/amd64`
+> and `linux/arm64` to `ghcr.io/ttkwzyttk/docker-nginx-certbot:<version>`.
+> Scripts and Nginx configuration are unchanged from upstream.
+
 Automatically create and renew website SSL certificates using the
 [Let's Encrypt][1] free certificate authority and its client [*certbot*][2].
 Built on top of the [official Nginx Docker images][9] (both Debian and Alpine),
